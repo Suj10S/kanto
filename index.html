@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kanto Educational Consultancy - Japan & Korea Student Visa</title>
+    <title>Kanto Japanese Language Centre - Japan Student Visa</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
@@ -48,12 +48,15 @@
 </head>
 <body class="bg-gray-50">
     <!-- Navigation Bar -->
-    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+    <nav class="bg-blue-100 shadow-lg fixed w-full top-0 z-50">
         <div class="max-w-7xl mx-auto px-4">
             <div class="flex justify-between items-center py-4">
                 <div class="flex items-center">
-                    <div class="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-4 py-2 rounded-lg font-bold text-xl">
-                        KANTO
+                    <div class="flex items-center mr-3">
+                        <img src="logo.jpg" alt="Kanto Japanese Language Centre Logo" class="w-10 h-10 rounded-full object-cover" onerror="this.src=''; this.alt='Logo failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-4 py-2 rounded-lg font-bold text-lg">
+                        Kanto
                     </div>
                 </div>
                 <div class="hidden md:flex space-x-8">
@@ -71,7 +74,7 @@
             </div>
         </div>
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+        <div id="mobile-menu" class="hidden md:hidden bg-blue-100 border-t">
             <div class="px-4 py-2 space-y-2">
                 <a href="#home" class="block text-gray-700 hover:text-blue-600 py-2">Home</a>
                 <a href="#about" class="block text-gray-700 hover:text-blue-600 py-2">About Us</a>
@@ -82,57 +85,158 @@
         </div>
     </nav>
 
+    <!-- Welcome Banner -->
+    <div id="welcomeBanner" class="fixed top-20 left-0 right-0 bg-gradient-to-r from-red-600 to-pink-600 text-white py-4 z-40 transform -translate-y-full transition-transform duration-1000">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-2">関東日本語クラスへようこそ</h2>
+            <p class="text-lg">Kanto Nihongo Kurasu e Yōkoso</p>
+            <p class="text-sm mt-1">Welcome to Kanto for Japanese Classes</p>
+        </div>
+    </div>
+
     <!-- Home Section -->
     <section id="home" class="pt-20">
         <!-- Cities Slideshow -->
-        <div class="slide-container h-96 bg-gray-900 relative">
-            <div class="slide active">
-                <div class="h-96 bg-gradient-to-r from-red-500 to-pink-500 flex items-center justify-center">
-                    <div class="text-center text-white">
-                        <h2 class="text-4xl font-bold mb-4">🏯 Tokyo, Japan</h2>
-                        <p class="text-xl">Experience the vibrant capital city</p>
+        <div class="max-w-md mx-auto pt-16">
+            <div class="slide-container w-48 h-48 bg-gray-900 relative mx-auto rounded-lg overflow-hidden shadow-lg">
+                <div class="slide active">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Tokyo.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🏯 Tokyo</h2>
+                                <p class="text-sm">Vibrant capital city</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="slide">
-                <div class="h-96 bg-gradient-to-r from-blue-500 to-teal-500 flex items-center justify-center">
-                    <div class="text-center text-white">
-                        <h2 class="text-4xl font-bold mb-4">🌸 Osaka, Japan</h2>
-                        <p class="text-xl">Discover Japan's kitchen</p>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Osaka.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🌸 Osaka</h2>
+                                <p class="text-sm">Japan's kitchen</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="slide">
-                <div class="h-96 bg-gradient-to-r from-green-500 to-blue-500 flex items-center justify-center">
-                    <div class="text-center text-white">
-                        <h2 class="text-4xl font-bold mb-4">⛩️ Kyoto, Japan</h2>
-                        <p class="text-xl">Ancient temples and traditions</p>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Kyoto.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">⛩️ Kyoto</h2>
+                                <p class="text-sm">Ancient temples</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="slide">
-                <div class="h-96 bg-gradient-to-r from-purple-500 to-indigo-500 flex items-center justify-center">
-                    <div class="text-center text-white">
-                        <h2 class="text-4xl font-bold mb-4">🏢 Seoul, South Korea</h2>
-                        <p class="text-xl">Modern metropolis with rich culture</p>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Hiroshima.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🗾 Hiroshima</h2>
+                                <p class="text-sm">Historic landscapes</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="slide">
-                <div class="h-96 bg-gradient-to-r from-orange-500 to-red-500 flex items-center justify-center">
-                    <div class="text-center text-white">
-                        <h2 class="text-4xl font-bold mb-4">🌊 Busan, South Korea</h2>
-                        <p class="text-xl">Beautiful coastal city</p>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Nagoya.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🏔️ Nagoya</h2>
+                                <p class="text-sm">Industrial hub</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Kawasaki.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🏭 Kawasaki</h2>
+                                <p class="text-sm">Modern city</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Nakawa.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🌊 Nakawa</h2>
+                                <p class="text-sm">Coastal beauty</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Sendai.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🏯 Sendai</h2>
+                                <p class="text-sm">City of trees</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Fukuoka.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🌸 Fukuoka</h2>
+                                <p class="text-sm">Gateway to Asia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Sapporo.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🏔️ Sapporo</h2>
+                                <p class="text-sm">Northern city</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Yokohama.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🌺 Yokohama</h2>
+                                <p class="text-sm">Port city</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Nara.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🏛️ Nara</h2>
+                                <p class="text-sm">Ancient capital</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="w-48 h-48 bg-cover bg-center relative" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Kobe.jpg');">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h2 class="text-xl font-bold mb-1">🌊 Kobe</h2>
+                                <p class="text-sm">Cosmopolitan port</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Navigation arrows -->
+                <button onclick="changeSlide(-1, 'cities')" class="absolute left-2 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-20 text-white p-1 rounded-full hover:bg-opacity-30 text-sm">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button onclick="changeSlide(1, 'cities')" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-20 text-white p-1 rounded-full hover:bg-opacity-30 text-sm">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
             </div>
-            <!-- Navigation arrows -->
-            <button onclick="changeSlide(-1, 'cities')" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-20 text-white p-2 rounded-full hover:bg-opacity-30">
-                <i class="fas fa-chevron-left"></i>
-            </button>
-            <button onclick="changeSlide(1, 'cities')" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-20 text-white p-2 rounded-full hover:bg-opacity-30">
-                <i class="fas fa-chevron-right"></i>
-            </button>
         </div>
 
         <!-- Partner Universities -->
@@ -154,8 +258,8 @@
                             </div>
                             <div class="bg-gradient-to-br from-purple-50 to-violet-100 p-6 rounded-lg text-center card-hover">
                                 <div class="text-4xl mb-4">🌟</div>
-                                <h3 class="text-xl font-semibold mb-2">Seoul National University</h3>
-                                <p class="text-gray-600">Top university in South Korea</p>
+                                <h3 class="text-xl font-semibold mb-2">Kyoto University</h3>
+                                <p class="text-gray-600">Prestigious research university</p>
                             </div>
                         </div>
                     </div>
@@ -163,8 +267,8 @@
                         <div class="grid md:grid-cols-3 gap-8">
                             <div class="bg-gradient-to-br from-red-50 to-pink-100 p-6 rounded-lg text-center card-hover">
                                 <div class="text-4xl mb-4">🏫</div>
-                                <h3 class="text-xl font-semibold mb-2">Yonsei University</h3>
-                                <p class="text-gray-600">Prestigious private university in Seoul</p>
+                                <h3 class="text-xl font-semibold mb-2">Osaka University</h3>
+                                <p class="text-gray-600">Leading national university in Osaka</p>
                             </div>
                             <div class="bg-gradient-to-br from-yellow-50 to-orange-100 p-6 rounded-lg text-center card-hover">
                                 <div class="text-4xl mb-4">📚</div>
@@ -173,8 +277,8 @@
                             </div>
                             <div class="bg-gradient-to-br from-teal-50 to-cyan-100 p-6 rounded-lg text-center card-hover">
                                 <div class="text-4xl mb-4">🎯</div>
-                                <h3 class="text-xl font-semibold mb-2">KAIST</h3>
-                                <p class="text-gray-600">Korea Advanced Institute of Science</p>
+                                <h3 class="text-xl font-semibold mb-2">Tohoku University</h3>
+                                <p class="text-gray-600">Research-intensive university in Sendai</p>
                             </div>
                         </div>
                     </div>
@@ -197,7 +301,7 @@
                             <div class="text-center">
                                 <div class="w-20 h-20 bg-gradient-to-br from-green-400 to-green-600 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">R</div>
                                 <p class="font-medium">Rajesh Thapa</p>
-                                <p class="text-sm text-gray-600">Seoul National</p>
+                                <p class="text-sm text-gray-600">Kyoto University</p>
                             </div>
                             <div class="text-center">
                                 <div class="w-20 h-20 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">S</div>
@@ -207,7 +311,7 @@
                             <div class="text-center">
                                 <div class="w-20 h-20 bg-gradient-to-br from-red-400 to-red-600 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">P</div>
                                 <p class="font-medium">Prakash Rai</p>
-                                <p class="text-sm text-gray-600">Yonsei University</p>
+                                <p class="text-sm text-gray-600">Osaka University</p>
                             </div>
                             <div class="text-center">
                                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-orange-600 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">M</div>
@@ -221,7 +325,7 @@
                             <div class="text-center">
                                 <div class="w-20 h-20 bg-gradient-to-br from-teal-400 to-teal-600 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">B</div>
                                 <p class="font-medium">Binod Tamang</p>
-                                <p class="text-sm text-gray-600">KAIST</p>
+                                <p class="text-sm text-gray-600">Hiroshima University</p>
                             </div>
                             <div class="text-center">
                                 <div class="w-20 h-20 bg-gradient-to-br from-indigo-400 to-indigo-600 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">K</div>
@@ -236,7 +340,7 @@
                             <div class="text-center">
                                 <div class="w-20 h-20 bg-gradient-to-br from-cyan-400 to-cyan-600 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">L</div>
                                 <p class="font-medium">Laxmi Poudel</p>
-                                <p class="text-sm text-gray-600">Busan University</p>
+                                <p class="text-sm text-gray-600">Nagoya University</p>
                             </div>
                             <div class="text-center">
                                 <div class="w-20 h-20 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold">N</div>
@@ -254,22 +358,22 @@
     <section id="about" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4">
             <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold text-gray-800 mb-6">About Kanto Educational Consultancy</h2>
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">About Kanto Japanese Language Centre</h2>
                 <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                    We are Nepal's leading educational consultancy specializing in Japan and Korea student visa services. 
-                    With years of experience and hundreds of successful placements, we guide students towards their dream education abroad.
+                    We are Nepal's leading educational consultancy specializing in Japan student visa services. 
+                    With years of experience and hundreds of successful placements, we guide students towards their dream education in Japan.
                 </p>
             </div>
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="text-center p-6 bg-gradient-to-br from-blue-50 to-indigo-100 rounded-lg card-hover">
                     <div class="text-5xl mb-4">🎯</div>
                     <h3 class="text-xl font-semibold mb-3">Our Mission</h3>
-                    <p class="text-gray-600">To provide comprehensive educational guidance and visa assistance for students aspiring to study in Japan and Korea.</p>
+                    <p class="text-gray-600">To provide comprehensive educational guidance and visa assistance for students aspiring to study in Japan.</p>
                 </div>
                 <div class="text-center p-6 bg-gradient-to-br from-green-50 to-emerald-100 rounded-lg card-hover">
                     <div class="text-5xl mb-4">👥</div>
                     <h3 class="text-xl font-semibold mb-3">Expert Team</h3>
-                    <p class="text-gray-600">Our experienced counselors have in-depth knowledge of Japanese and Korean education systems and visa processes.</p>
+                    <p class="text-gray-600">Our experienced counselors have in-depth knowledge of Japanese education systems and visa processes.</p>
                 </div>
                 <div class="text-center p-6 bg-gradient-to-br from-purple-50 to-violet-100 rounded-lg card-hover">
                     <div class="text-5xl mb-4">🏆</div>
@@ -285,13 +389,13 @@
         <div class="max-w-7xl mx-auto px-4">
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-bold text-gray-800 mb-6">Our Services</h2>
-                <p class="text-xl text-gray-600">Comprehensive support for your educational journey</p>
+                <p class="text-xl text-gray-600">Comprehensive support for your Japan education journey</p>
             </div>
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div class="bg-white p-6 rounded-lg shadow-lg card-hover">
                     <div class="text-4xl mb-4 text-blue-600">📋</div>
                     <h3 class="text-xl font-semibold mb-3">Visa Consultation</h3>
-                    <p class="text-gray-600">Complete guidance for Japan and Korea student visa applications with document preparation.</p>
+                    <p class="text-gray-600">Complete guidance for Japan student visa applications with document preparation.</p>
                 </div>
                 <div class="bg-white p-6 rounded-lg shadow-lg card-hover">
                     <div class="text-4xl mb-4 text-green-600">🏫</div>
@@ -306,7 +410,7 @@
                 <div class="bg-white p-6 rounded-lg shadow-lg card-hover">
                     <div class="text-4xl mb-4 text-red-600">🗣️</div>
                     <h3 class="text-xl font-semibold mb-3">Language Training</h3>
-                    <p class="text-gray-600">Japanese and Korean language classes to prepare you for your studies abroad.</p>
+                    <p class="text-gray-600">Japanese language classes to prepare you for your studies in Japan.</p>
                 </div>
                 <div class="bg-white p-6 rounded-lg shadow-lg card-hover">
                     <div class="text-4xl mb-4 text-yellow-600">✈️</div>
@@ -382,10 +486,11 @@
                         </div>
                         <div class="mb-4">
                             <select id="country" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" required>
-                                <option value="">Select Destination Country</option>
-                                <option value="Japan">Japan</option>
-                                <option value="Korea">South Korea</option>
-                                <option value="Both">Both Japan & Korea</option>
+                                <option value="">Select Study Program</option>
+                                <option value="Undergraduate">Undergraduate Program</option>
+                                <option value="Graduate">Graduate Program</option>
+                                <option value="Language School">Language School</option>
+                                <option value="Vocational">Vocational Training</option>
                             </select>
                         </div>
                         <div class="mb-6">
@@ -430,7 +535,7 @@
                         <div class="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-full flex items-center justify-center text-white font-bold mr-4">R</div>
                         <div>
                             <h4 class="font-semibold">Rajesh Thapa</h4>
-                            <p class="text-sm text-gray-600">Seoul National University</p>
+                            <p class="text-sm text-gray-600">Kyoto University</p>
                         </div>
                     </div>
                     <div class="text-yellow-400 mb-3">
@@ -440,7 +545,7 @@
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
                     </div>
-                    <p class="text-gray-600">"Professional service and excellent support. They helped me get admission to my dream university in Korea!"</p>
+                    <p class="text-gray-600">"Professional service and excellent support. They helped me get admission to my dream university in Japan!"</p>
                 </div>
                 <div class="bg-white p-6 rounded-lg shadow-lg card-hover">
                     <div class="flex items-center mb-4">
@@ -468,10 +573,24 @@
         <div class="max-w-7xl mx-auto px-4">
             <div class="grid md:grid-cols-4 gap-8">
                 <div>
-                    <div class="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-4 py-2 rounded-lg font-bold text-xl mb-4 inline-block">
-                        KANTO
+                    <div class="flex items-center mb-4">
+                        <svg class="w-8 h-8 text-blue-600 mr-2" viewBox="0 0 100 100" fill="currentColor">
+                            <circle cx="50" cy="50" r="45" fill="url(#footerLogoGradient)" stroke="#fff" stroke-width="2"/>
+                            <text x="50" y="35" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="white">関</text>
+                            <text x="50" y="55" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="white">東</text>
+                            <text x="50" y="75" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="white">KANTO</text>
+                            <defs>
+                                <linearGradient id="footerLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#3B82F6"/>
+                                    <stop offset="100%" style="stop-color:#8B5CF6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-3 py-1 rounded-lg font-bold text-sm">
+                            Kanto Japanese Language Centre
+                        </div>
                     </div>
-                    <p class="text-gray-400">Your trusted partner for Japan and Korea education.</p>
+                    <p class="text-gray-400">Your trusted partner for Japan education.</p>
                 </div>
                 <div>
                     <h4 class="font-semibold mb-4">Quick Links</h4>
@@ -486,9 +605,9 @@
                     <h4 class="font-semibold mb-4">Services</h4>
                     <ul class="space-y-2 text-gray-400">
                         <li>Japan Student Visa</li>
-                        <li>Korea Student Visa</li>
                         <li>University Selection</li>
-                        <li>Language Training</li>
+                        <li>Japanese Language Training</li>
+                        <li>Pre-departure Support</li>
                     </ul>
                 </div>
                 <div>
@@ -504,42 +623,40 @@
                 </div>
             </div>
             <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2025 All rights reserved by Kanto Educational Consultancy</p>
+                <p>&copy; 2025 All rights reserved by Kanto Japanese Language Centre</p>
             </div>
         </div>
     </footer>
 
     <!-- Floating WhatsApp -->
     <div class="floating-whatsapp">
-        <button onclick="openWhatsApp()" class="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition duration-300">
+        <a href="https://wa.me/9779800000000?text=Hello%21%20I%27m%20interested%20in%20studying%20in%20Japan.%20Can%20you%20please%20provide%20me%20with%20more%20information%20about%20your%20services%3F" target="_blank" class="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition duration-300 flex items-center justify-center">
             <i class="fab fa-whatsapp text-2xl"></i>
-        </button>
-    </div>
-
-    <!-- WhatsApp Modal -->
-    <div id="whatsappModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
-        <div class="bg-white rounded-lg p-6 max-w-md w-full mx-4">
-            <div class="flex justify-between items-center mb-4">
-                <h3 class="text-xl font-semibold">WhatsApp Message</h3>
-                <button onclick="closeWhatsApp()" class="text-gray-500 hover:text-gray-700">
-                    <i class="fas fa-times text-xl"></i>
-                </button>
-            </div>
-            <form id="whatsappForm">
-                <div class="mb-4">
-                    <input type="text" id="whatsappName" placeholder="Your Name" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent" required>
-                </div>
-                <div class="mb-4">
-                    <textarea id="whatsappMessage" rows="4" placeholder="Your Message" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent" required></textarea>
-                </div>
-                <button type="submit" class="w-full bg-green-500 hover:bg-green-600 text-white py-3 px-6 rounded-lg transition duration-300 font-semibold">
-                    Send WhatsApp Message
-                </button>
-            </form>
-        </div>
+        </a>
     </div>
 
     <script>
+        // Welcome banner and sound functionality
+        window.addEventListener('load', function() {
+            // Show welcome banner
+            setTimeout(() => {
+                const banner = document.getElementById('welcomeBanner');
+                banner.classList.remove('-translate-y-full');
+                banner.classList.add('translate-y-0');
+                
+                // Play welcome sound using Web Speech API
+                if ('speechSynthesis' in window) {
+                    const utterance = new SpeechSynthesisUtterance('関東日本語クラスへようこそ');
+                    utterance.lang = 'ja-JP';
+                    utterance.rate = 0.8;
+                    utterance.pitch = 1.1;
+                    speechSynthesis.speak(utterance);
+                }
+                
+                // Banner stays permanently fixed - no auto-hide timer
+            }, 1000);
+        });
+
         // Mobile menu toggle
         document.getElementById('mobile-menu-btn').addEventListener('click', function() {
             const mobileMenu = document.getElementById('mobile-menu');
@@ -635,34 +752,7 @@
             this.reset();
         });
 
-        // WhatsApp functionality
-        function openWhatsApp() {
-            document.getElementById('whatsappModal').classList.remove('hidden');
-        }
-
-        function closeWhatsApp() {
-            document.getElementById('whatsappModal').classList.add('hidden');
-        }
-
-        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const name = document.getElementById('whatsappName').value;
-            const message = document.getElementById('whatsappMessage').value;
-            const whatsappMessage = `Hello! My name is ${name}. ${message}`;
-            const whatsappURL = `https://wa.me/9779800000000?text=${encodeURIComponent(whatsappMessage)}`;
-            
-            window.open(whatsappURL, '_blank');
-            closeWhatsApp();
-            this.reset();
-        });
-
-        // Close modal when clicking outside
-        document.getElementById('whatsappModal').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeWhatsApp();
-            }
-        });
+        // WhatsApp button - direct link with custom message
     </script>
-<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9779080607f4d8b9',t:'MTc1NjYwNjY0NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'977c61d515ded8b9',t:'MTc1NjY0MTc4MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
